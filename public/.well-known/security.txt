@@ -1,0 +1,4 @@
+Contact: mailto:contact@krystianschmidt.de
+Expires: 2027-11-29T00:00:00.000Z
+Preferred-Languages: en, de
+Canonical: https://krystianschmidt.de/.well-known/security.txt
